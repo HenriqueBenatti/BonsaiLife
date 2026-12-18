@@ -1,0 +1,4 @@
+Coloque aqui as fotos das espécies, uma por arquivo, com ESTES nomes exatos:
+ficus.jpg  juniperus.jpg  carmona.jpg  serissa.jpg  acer.jpg  pinus.jpg  ulmus.jpg
+Formato: JPG, proporção 4:3 (ex.: 1200 x 900 px), até uns 200 KB cada.
+Sem a foto, o app mostra o espaço provisório com a folha.
